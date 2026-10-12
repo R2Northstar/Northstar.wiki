@@ -1,1 +1,0 @@
-### MOVED TO: https://r2northstar.gitbook.io/r2northstar-wiki/installing-northstar/basic-setup
